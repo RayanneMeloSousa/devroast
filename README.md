@@ -1,15 +1,5 @@
 # devroast
 
-<p align="center">
-  <img src="https://img.shields.io/github/license/RayanneMeloSousa/devroast" alt="License" />
-  <img src="https://img.shields.io/github/issues/RayanneMeloSousa/devroast" alt="Issues" />
-  <img src="https://img.shields.io/github/stars/RayanneMeloSousa/devroast" alt="Stars" />
-</p>
-
-<p align="center">
-  <img src=".github/cover.png" alt="DevRoast Cover" width="600" />
-</p>
-
 Desafie seu código a ser roasted — brutalmente.
 
 ## O que é?

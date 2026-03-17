@@ -3,11 +3,7 @@
 import { useState } from 'react';
 import {
   Button,
-  CodeEditorBody,
-  CodeEditorHeader,
-  CodeEditorLineNumbers,
   CodeEditorRoot,
-  CodeEditorTextarea,
   NavbarLink,
   NavbarLinks,
   NavbarLogo,
@@ -63,13 +59,7 @@ export default function Home() {
         </p>
       </div>
 
-      <CodeEditorRoot>
-        <CodeEditorHeader />
-        <CodeEditorBody>
-          <CodeEditorLineNumbers />
-          <CodeEditorTextarea value={code} onChange={setCode} />
-        </CodeEditorBody>
-      </CodeEditorRoot>
+      <CodeEditorRoot value={code} onChange={setCode} />
 
       <div className="flex items-center justify-between max-w-[780px] w-full">
         <div className="flex items-center gap-4">
